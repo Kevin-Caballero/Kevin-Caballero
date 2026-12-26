@@ -1,16 +1,18 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Kevin Caballero
-========================================================================================================================================
+# Hi, I'm Kevin Caballero
 
-Full-Stack Software Developer
------------------------------
+**Software engineer. Co-founder and CTO at [Mercius](https://mercius.io).**
 
-I am a passionate software developer with experience in full-stack environments using Angular, Ionic, Electron, and NestJS, as well as DevOps tools such as Docker, AWS, and CI/CD. I adapt quickly to new challenges, enjoy problem-solving, and strive to deliver efficient, well-structured solutions. I have worked in international teams, fully remote environments, and I am familiar with agile methodologies such as Scrum, Kanban, and XP.
+[![Portfolio of Kevin Caballero](preview.jpg)](https://caballerokevin.com)
 
-*   ✉️  You can contact me at [caballero.kevin94@gmail.com](mailto:caballero.kevin94@gmail.com)
-*   🚀  I'm currently working on [Traffgen Europe](http://traffgen.com/)
-*   🧠  I'm currently learning Computer Science degree at UOC (software track)
-*   👥  I'm looking to collaborate on Exciting and innovative projects, especially those involving web applications or emerging technologies.
-*   💬  Ask me about 1st place in Malakabot 2015 (speed robots), speaker at Malakabot (3D prosthetics), participant in Don Bosco National Award 2016, and secretly Spiderman… but don’t tell anyone
+### [caballerokevin.com](https://caballerokevin.com)
+
+I have more than 6 years of experience in microservices, web, mobile and AI integration. At Mercius I lead the technical side: architecture, development and product decisions. We build an AI agent that calls and messages CRM contacts on WhatsApp, re-engages the ones that went quiet and handles follow-ups at any hour.
+
+*   🧭  Before that, I spent four years at Traffgen Europe building APIs and microservices with NestJS
+*   🎓  Computer Science degree (Software) at UOC, 2026. Now studying a Master's in Cybersecurity and Privacy
+*   🏛️  My final degree project is [iDemos](https://kevin-caballero.github.io/idemos-framework/), a mobile app that explains the laws going through the Spanish Congress in plain language and lets people vote on them
+*   💬  Ask me about 1st place in Malakabot 2015 (speed robots), my talk at Malakabot about 3D-printed prosthetics, or being secretly Spiderman… but don't tell anyone
+*   ✉️  [caballero.kevin94@gmail.com](mailto:caballero.kevin94@gmail.com)
 
 ### Skills
 
