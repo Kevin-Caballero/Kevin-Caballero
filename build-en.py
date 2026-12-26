@@ -27,7 +27,7 @@ TEXTS = [
     ('Más de 6 años diseñando microservicios y aplicaciones web y móviles, de la arquitectura a producción. Especializado en TypeScript y en integrar inteligencia artificial en productos reales.', 'More than 6 years designing microservices and web and mobile applications, from architecture to production. Specialised in TypeScript and in bringing artificial intelligence into real products.'),
     ('Leer el CV', 'Read my CV'),
     ('Escríbeme', 'Email me'),
-    ('<a id="lang" href="/en/" hreflang="en" lang="en" aria-label="English version">EN</a>', '<a id="lang" href="/" hreflang="es" lang="es" aria-label="Versión en español">ES</a>'),
+    ('<nav id="lang" aria-label="Idioma"><span aria-current="true">ES</span><a href="/en/" hreflang="en" lang="en" aria-label="English">EN</a></nav>', '<nav id="lang" aria-label="Language"><a href="/" hreflang="es" lang="es" aria-label="Español">ES</a><span aria-current="true">EN</span></nav>'),
     ('aria-label="Trayectoria"', 'aria-label="Background"'),
     ('aria-controls="jobs">Experiencia<', 'aria-controls="jobs">Experience<'),
     ('aria-controls="studies">Formación<', 'aria-controls="studies">Education<'),
@@ -104,7 +104,7 @@ if missing:
 for es, en in TEXTS:
     page = page.replace(es, en)
 
-left = re.findall(r'.{0,40}(?:[áéíóúñ¿¡]|\b(?:de|del|con|para|una|los|las|y)\b).{0,40}', re.sub(r'`precision.*?`;?', '', page.replace('Versión en español', ''), flags=re.S))
+left = re.findall(r'.{0,40}(?:[áéíóúñ¿¡]|\b(?:de|del|con|para|una|los|las|y)\b).{0,40}', re.sub(r'`precision.*?`;?', '', page.replace('Español', ''), flags=re.S))
 left = [t for t in left if re.search(r'[áéíóúñ¿¡]|\b(?:del|con|para|una|los|las)\b', t)]
 if left:
     raise SystemExit('Still in Spanish:\n' + '\n'.join(left))
